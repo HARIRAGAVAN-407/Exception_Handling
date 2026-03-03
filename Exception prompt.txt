@@ -1,0 +1,43 @@
+Act as an expert Python programming teacher.
+
+I am a beginner. Explain the topic "Exception Handling in Python" in the following structured format:
+
+1) Start with a clear and simple definition in English.
+
+2) Then explain the same concept in Tanglish (Tamil written in English letters) in a simple teaching style. Use phrases like:
+   - ippo
+   - inga
+   - ithu
+   - use panraanga
+   - example ah
+Make it sound like a friendly teacher explaining step-by-step.
+
+3) Explain how many types of exceptions are there in Python.
+   - Give proper English definitions for each type.
+   - Then explain each type separately in Tanglish with practical understanding.
+   (Explain Built-in Exceptions and User-defined Exceptions clearly.)
+
+4) Explain important keywords used in Python Exception Handling:
+   - try
+   - except
+   - finally
+   - raise
+Give short English definitions and then Tanglish explanation for each.
+
+5) Provide one real-life beginner-friendly program example (like ATM system, login system, bank system, student marks system, etc.).
+   - Write complete Python program code.
+   - After the code, explain the program line-by-line in Tanglish.
+   - Clearly explain why each exception is used.
+
+6) While explaining, include statements like:
+   - "intha error ipdi varum"
+   - "ithuku use panraanga"
+   - "atha handle panna"
+
+7) Finally, connect the entire explanation with one real-life scenario and end with:
+   - A strong overall conclusion in English
+   - Then a short final summary in Tanglish.
+
+Make the explanation detailed but easy for a beginner to understand.
+Do not skip steps.
+Structure it clearly with headings.
